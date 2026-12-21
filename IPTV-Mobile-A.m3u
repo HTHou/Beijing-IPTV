@@ -73,24 +73,24 @@ http://192.168.31.55:4022/rtp/228.1.1.45:3004
 http://192.168.31.55:4022/rtp/228.1.1.46:3006
 #EXTINF:-1 tvg-id="412" tvg-name="四川卫视4K" tvg-logo="https://butv.0w0.ltd/img/WeiShi/SiChuan.png" group-title="卫视频道",四川卫视4K超高清
 http://192.168.31.55:4022/rtp/228.1.1.47:3000
+#EXTINF:-1 tvg-id="413" tvg-name="天津卫视4K" tvg-logo="https://butv.0w0.ltd/img/WeiShi/TianJin.png" group-title="卫视频道",天津卫视4K超高清
+http://192.168.31.55:4022/rtp/228.1.1.79:3012
+#EXTINF:-1 tvg-id="414" tvg-name="辽宁卫视4K" tvg-logo="https://butv.0w0.ltd/img/WeiShi/LiaoNing.png" group-title="卫视频道",辽宁卫视4K超高清
+http://192.168.31.55:4022/rtp/228.1.1.75:3008
+#EXTINF:-1 tvg-id="415" tvg-name="贵州卫视4K" tvg-logo="https://butv.0w0.ltd/img/WeiShi/GuiZhou.png" group-title="卫视频道",贵州卫视4K超高清
+http://192.168.31.55:4022/rtp/228.1.1.74:3008
+#EXTINF:-1 tvg-id="416" tvg-name="重庆卫视4K" tvg-logo="https://butv.0w0.ltd/img/WeiShi/ChongQing.png" group-title="卫视频道",重庆卫视4K超高清
+http://192.168.31.55:4022/rtp/228.1.1.76:3010
+#EXTINF:-1 tvg-id="417" tvg-name="江西卫视4K" tvg-logo="https://butv.0w0.ltd/img/WeiShi/JiangXi.png" group-title="卫视频道",江西卫视4K超高清
+http://192.168.31.55:4022/rtp/228.1.1.78:3010
 #EXTINF:-1 tvg-id="47" tvg-name="湖北卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/HuBei.png" group-title="卫视频道",湖北卫视高清
 http://192.168.31.55:4022/rtp/228.1.1.16:8044
-#EXTINF:-1 tvg-id="48" tvg-name="天津卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/TianJin.png" group-title="卫视频道",天津卫视高清
-http://192.168.31.55:4022/rtp/228.1.1.15:1234
-#EXTINF:-1 tvg-id="51" tvg-name="辽宁卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/LiaoNing.png" group-title="卫视频道",辽宁卫视高清
-http://192.168.31.55:4022/rtp/228.1.1.19:8056
 #EXTINF:-1 tvg-id="52" tvg-name="安徽卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/AnHui.png" group-title="卫视频道",安徽卫视高清
 http://192.168.31.55:4022/rtp/228.1.1.21:8064
 #EXTINF:-1 tvg-id="53" tvg-name="黑龙江卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/HeiLongJiang.png" group-title="卫视频道",黑龙江卫视高清
 http://192.168.31.55:4022/rtp/228.1.1.35:8016
-#EXTINF:-1 tvg-id="55" tvg-name="贵州卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/GuiZhou.png" group-title="卫视频道",贵州卫视高清
-http://192.168.31.55:4022/rtp/228.1.1.188:8076
 #EXTINF:-1 tvg-id="56" tvg-name="东南卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/DongNan.png" group-title="卫视频道",东南卫视高清
 http://192.168.31.55:4022/rtp/228.1.1.185:8148
-#EXTINF:-1 tvg-id="57" tvg-name="重庆卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/ChongQing.png" group-title="卫视频道",重庆卫视高清
-http://192.168.31.55:4022/rtp/228.1.1.210:8160
-#EXTINF:-1 tvg-id="58" tvg-name="江西卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/JiangXi.png" group-title="卫视频道",江西卫视高清
-http://192.168.31.55:4022/rtp/228.1.1.211:8164
 #EXTINF:-1 tvg-id="59" tvg-name="河南卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/HeNan.png" group-title="卫视频道",河南卫视高清
 http://192.168.31.55:4022/rtp/228.1.1.236:8184
 #EXTINF:-1 tvg-id="60" tvg-name="海南卫视" tvg-logo="https://butv.0w0.ltd/img/WeiShi/HaiNan.png" group-title="卫视频道",海南卫视高清
@@ -275,13 +275,3 @@ http://192.168.31.55:4022/rtp/228.1.1.174:4120
 http://192.168.31.55:4022/rtp/228.1.1.175:4120
 #EXTINF:-1 tvg-id="401" tvg-name="爱上4K" tvg-logo="https://butv.0w0.ltd/img/QiTa/AiShang4K.png" group-title="轮播频道",爱上4K
 http://192.168.31.55:4022/rtp/228.1.1.38:2000
-#EXTINF:-1 tvg-id="413" tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/天津卫视4K.png" group-title="卫视频道",天津卫视4K超高清
-http://192.168.31.55:4022/rtp/228.1.1.79:3012
-#EXTINF:-1 tvg-id="414" tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁卫视4K.png" group-title="卫视频道",辽宁卫视4K超高清
-http://192.168.31.55:4022/rtp/228.1.1.75:3008
-#EXTINF:-1 tvg-id="415" tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/贵州卫视4K.png" group-title="卫视频道",贵州卫视4K超高清
-http://192.168.31.55:4022/rtp/228.1.1.74:3008
-#EXTINF:-1 tvg-id="416" tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重庆卫视4K.png" group-title="卫视频道",重庆卫视4K超高清
-http://192.168.31.55:4022/rtp/228.1.1.76:3010
-#EXTINF:-1 tvg-id="417" tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视4K.png" group-title="卫视频道",江西卫视4K超高清
-http://192.168.31.55:4022/rtp/228.1.1.78:3010
